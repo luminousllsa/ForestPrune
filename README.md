@@ -76,7 +76,7 @@ Due to the great saving of computation and memory overhead, token compression ha
 3. [Step 3]
 4. [Step 4]
 
----
+--- -->
 
 ## 📂 Repository Structure
 
@@ -90,4 +90,17 @@ Due to the great saving of computation and memory overhead, token compression ha
 ├── checkpoints/             # saved checkpoints (optional)
 ├── outputs/                 # logs / results
 ├── requirements.txt
-└── README.md -->
+└── README.md
+```
+
+## Citation
+```bibtex
+@inproceedings{ju2026forestprune,
+  title     = {{ForestPrune}: High-ratio Visual Token Compression for Video Multimodal Large Language Models via Spatial-Temporal Forest Modeling},
+  author    = {Ju, Shaobo and Song, Baiyang and Chen, Tao and Zhang, Jiapeng and Wu, Qiong and Chang, Chao and Wang, Huaixi and Zhou, Yiyi and Ji, Rongrong},
+  booktitle = {Proceedings of the IEEE/CVF Conference on Computer Vision and Pattern Recognition (CVPR) Findings},
+  pages     = {8326--8336},
+  month     = {June},
+  year      = {2026}
+}
+```
